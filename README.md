@@ -1,5 +1,6 @@
 # 💫 About Me:
-Hi I am Prathmesh Surwase working on various project .I am full stack developer working on various project and also flutter developer looking for freelance and internship opportunity 
+Hi, I'm Prathmesh 👋
+I build web and mobile apps and I'm looking for internships in frontend, full-stack, and Flutter roles.
 
 
 ## 🌐 Socials:
